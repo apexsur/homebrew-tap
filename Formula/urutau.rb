@@ -1,9 +1,10 @@
 class Urutau < Formula
   desc "Tiling window manager and notch bar that needs no change to SIP"
   homepage "https://github.com/apexsur/urutau"
-  url "https://github.com/apexsur/urutau/archive/refs/tags/2026.12.0.tar.gz"
-  sha256 "e520c640431cb4bcfee7ec9117f359748bc734c2285ac77bb26e3a18789f6954"
+  url "https://github.com/apexsur/urutau/archive/refs/tags/v26.12.1.tar.gz"
+  sha256 "daa3129e95332fe42124370d51b67cec119ef76f89b5d7d0709a7041c93f4524"
   license "AGPL-3.0-or-later"
+  version_scheme 1
   head "https://github.com/apexsur/urutau.git", branch: "main"
 
   depends_on "rust" => :build
